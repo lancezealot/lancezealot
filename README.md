@@ -14,7 +14,7 @@ I specialize in penetration testing, vulnerability assessment, threat analysis, 
 
 ### Who Am I?
 
-Hello, I'm **John Reyl**, a Computer Science graduate with a strong passion for technology, problem-solving, and information security. While my current professional role is as a Medical Insurance Approvals Coordinator, where I manage insurance authorization processes, documentation review, and coordination between healthcare providers and insurance companies, my long-term career goal is to transition into the cybersecurity field.
+Hello, I'm **John Reyl**, a Computer Science graduate with a strong passion for technology, problem-solving, and information security. While my current professional role is as a Medical Insurance Approvals Coordinator, where I manage insurance authorization processes, documentation review, and coordination between healthcare providers and insurance companies, my long-term career goal is to transition into the cybersecurity field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
 
 My background in Computer Science has provided me with a solid foundation in networking, operating systems, programming, and information technology principles. Over time, I developed a strong interest in cybersecurity and have dedicated myself to continuous learning through self-study, hands-on labs, security research, and industry training.
 
