@@ -118,9 +118,9 @@ Splunk, Windows Server, Sysmon
 
 Email: andoyjohn@gmail.com
 
-LinkedIn: <a href="https://linkedin.com/in/johnreylandoy">
+LinkedIn: linkedin.com/in/johnreylandoy
 
-GitHub: <a href="https://:github.com/lancezealot">
+GitHub: github.com/lancezealot
 
 Location: Ras Al Khaimah, United Arab Emirates
 
