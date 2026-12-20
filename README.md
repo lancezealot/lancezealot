@@ -1,12 +1,11 @@
 ## JOHN REYL ANDOY
 
-**CYBERSECURITY ANALYST | ETHICAL HACKER | SECURITY RESEARCHER**
+**ASPIRING SOC ANALYST (TIER 1) | SIEM LOG ANALYSIS & ALERT TRIAGE | SECURITY OPERATIONS**
 
-### Defending Digital Assets Through Offensive & Defensive Security
+Transitioning into Cyber Defense with Hands-On Threat Detection & Operational Rigor
+Computer Science graduate and Google Cybersecurity certified professional transitioning into Tier 1 Security Operations. Trained in SIEM log analysis, phishing triage, endpoint monitoring, and incident escalation—combining offensive security lab experience with 13+ years of high-compliance operational background to protect business assets.
 
-I specialize in penetration testing, vulnerability assessment, threat analysis, and security engineering. Passionate about identifying weaknesses before attackers do and helping organizations build resilient security programs.
-
-[View Projects] [Download Resume] [Contact Me]
+[View SOC Lab Portfolio] [Download CV] [Contact Me]
 
 ---
 
