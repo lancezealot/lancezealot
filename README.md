@@ -11,17 +11,17 @@ Computer Science graduate and Google Cybersecurity certified professional transi
 
 ## Objective
 
-### Who Am I?
+Computer Science graduate and Google Cybersecurity certified professional transitioning into a Tier 1 Security Operations Center (SOC) Analyst role.
+While my current career is rooted in healthcare operations as a Medical Insurance Approvals Coordinator, my core foundation is in IT—backed by a B.S. in Computer Science and intensive, hands-on defensive security training. Over the past year, I have focused on building practical SOC readiness through structured labs, real-world alert simulations, and continuous study.
 
-A Computer Science graduate with a strong passion for technology, problem-solving, and information security. While my current professional role is as a Medical Insurance Approvals Coordinator, where I manage insurance authorization processes, documentation review, and coordination between healthcare providers and insurance companies, my long-term career goal is to transition into the cybersecurity field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+Core SOC & Technical Skills:
+• Security Operations: Alert Triage, Incident Investigation & Escalation, Phishing Analysis, False-Positive Reduction
+• Monitoring & Analysis: SIEM Log Analysis (Splunk / ELK), Network Traffic Inspection (Wireshark), Endpoint Monitoring
+• Foundations: TCP/IP Networking, Windows & Linux OS Administration, MITRE ATT&CK Framework, Vulnerability Assessment
 
-My background in Computer Science has provided me with a solid foundation in networking, operating systems, programming, and information technology principles. Over time, I developed a strong interest in cybersecurity and have dedicated myself to continuous learning through self-study, hands-on labs, security research, and industry training.
-
-I am currently expanding my cybersecurity expertise by studying topics such as network security, vulnerability assessment, threat detection, security operations, ethical hacking, and risk management. Through practical exercises and security-focused learning platforms, I have built a strong understanding of cybersecurity fundamentals and continue to develop the technical skills required to succeed in the industry.
-
-My unique combination of analytical thinking, attention to detail, and professional experience in a highly regulated healthcare environment has strengthened my ability to assess risks, follow security-conscious processes, and work effectively under pressure. I am actively working toward a career in cybersecurity and am eager to apply my growing knowledge to help organizations protect their systems, data, and digital assets.
-
-Outside of work, I enjoy exploring new security technologies, participating in cybersecurity labs and challenges, and staying updated on the latest trends and threats within the cybersecurity landscape.
+Why Healthcare Operations Translates to the SOC:
+Working in a high-volume, strictly regulated medical environment has trained me to follow strict Standard Operating Procedures (SOPs), spot documentation anomalies quickly, protect sensitive patient data, and stay calm under tight SLA deadlines—the exact discipline required on a Tier 1 SOC floor.
+I actively document my threat investigations, SIEM queries, and incident write-ups in my GitHub portfolio. Open to Tier 1 SOC Analyst and Junior Cybersecurity Analyst opportunities (UAE & Remote).
 
 ---
 
@@ -118,9 +118,9 @@ Splunk, Windows Server, Sysmon
 
 Email: andoyjohn@gmail.com
 
-LinkedIn: linkedin.com/in/johnreylandoy
+LinkedIn: <a href="https://linkedin.com/in/johnreylandoy">
 
-GitHub: github.com/lancezealot
+GitHub: <a href="https://:github.com/lancezealot">
 
 Location: Ras Al Khaimah, United Arab Emirates
 
