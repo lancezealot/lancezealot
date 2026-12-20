@@ -8,7 +8,6 @@ Computer Science graduate and Google Cybersecurity certified professional transi
 [View SOC Lab Portfolio] [Download CV] [Contact Me]
 
 ---
-
 ## Objective
 
 Computer Science graduate and Google Cybersecurity certified professional transitioning into a Tier 1 Security Operations Center (SOC) Analyst role.
@@ -24,7 +23,6 @@ Working in a high-volume, strictly regulated medical environment has trained me 
 I actively document my threat investigations, SIEM queries, and incident write-ups in my GitHub portfolio. Open to Tier 1 SOC Analyst and Junior Cybersecurity Analyst opportunities (UAE & Remote).
 
 ---
-
 ## Skills
 
 ### Defensive Security
@@ -62,7 +60,6 @@ I actively document my threat investigations, SIEM queries, and incident write-u
 </div>
 
 ---
-
 ## Featured Projects
 
 ### 1. SOC SIEM Home Lab
@@ -98,7 +95,6 @@ Splunk, Brim (Zeek & Suricata), Windows Event Logs, Sysmon, CyberChef
 <a href="https://github.com/lancezealot/SOC-Detection-Lab">[View Project]</a>
 
 ---
-
 ## Certifications
 
 **Course/Training Certificate**
@@ -121,13 +117,12 @@ Splunk, Brim (Zeek & Suricata), Windows Event Logs, Sysmon, CyberChef
 
 
 ---
-
 ## Achievements
 
 * Top 5% on TryHackMe
+
   
 ---
-
 ## Contact
 
 ### Let's Connect
@@ -141,7 +136,6 @@ GitHub: github.com/lancezealot
 Location: Ras Al Khaimah, United Arab Emirates
 
 ---
-
 ## Footer
 
 © 2026 John Reyl
