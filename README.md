@@ -65,7 +65,7 @@ I actively document my threat investigations, SIEM queries, and incident write-u
 
 ## Featured Projects
 
-### 1. SOC Detection Lab
+### 1. SOC SIEM Home Lab
 
 Built a home Security Operations Center environment for threat detection and incident monitoring.
 
@@ -78,6 +78,22 @@ Built a home Security Operations Center environment for threat detection and inc
 
 **Technologies**
 Splunk, Windows Server, Sysmon
+
+<a href="https://github.com/lancezealot/SOC-Detection-Lab">[View Project]</a>
+
+### 2. SOC Alert Triage & Investigations
+
+Conducted end-to-end alert triage and incident investigations across five simulated enterprise attack scenarios: phishing, brute-force authentication, malware persistence, C2 beaconing, and privilege escalation.
+
+**Components**
+
+* Alert Triage & Verdict Validation
+* SIEM Log Querying & Timeline Reconstruction
+* MITRE ATT&CK Mapping & IoC Enrichment
+* Custom SPL Detection Rules & Escalation Reports
+
+**Technologies**
+Splunk, Brim (Zeek & Suricata), Windows Event Logs, Sysmon, CyberChef
 
 <a href="https://github.com/lancezealot/SOC-Detection-Lab">[View Project]</a>
 
